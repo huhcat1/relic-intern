@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+__pycache__
+# 安栄観光の運航データは公開しない
+cache/
+sailings.csv
+routes_daily.csv
+notices.csv
+waves_hourly.csv
+waves_*.csv
+train_*.csv
