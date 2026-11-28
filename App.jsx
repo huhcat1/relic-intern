@@ -15,13 +15,13 @@
  */
 
 import { useState, useMemo, useEffect } from "react";
-import { getForecast as getLiveForecast } from "./lib/forecast";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Switch } from "@/components/ui/switch";
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+import { getForecast as getLiveForecast } from "./forecast";
+import { Button } from "./button";
+import { Badge } from "./badge";
+import { Input } from "./input";
+import { Label } from "./label";
+import { Switch } from "./switch";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "./tabs";
 import {
   Ship, CalendarDays, Ticket, Store, User, Waves, AlertTriangle,
   ChevronDown, Check, Home, Plane, BedDouble, Car, Compass, Send,
